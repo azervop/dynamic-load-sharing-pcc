@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code and data: Dynamic Distributed Load Sharing in Heterogeneous Server Pools"
+type: software
+authors:
+  - family-names: Zervopoulos
+    given-names: Alexandros
+    orcid: "https://orcid.org/0000-0003-1951-6149"
+preferred-citation:
+  type: article
+  title: "Dynamic Distributed Load Sharing in Heterogeneous Server Pools: Performance Analysis and Application to Service Function Chains"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: Zervopoulos
+      given-names: Alexandros
+      orcid: "https://orcid.org/0000-0003-1951-6149"
+    - family-names: Oikonomou
+      given-names: Konstantinos
+      orcid: "https://orcid.org/0000-0001-7279-9710"
+references:
+  - type: article
+    title: "Mean Field and Refined Mean Field Approximations for Heterogeneous Systems: It Works!"
+    notes: "Method of estimators/refined_mean_field.py"
+    journal: "Proceedings of the ACM on Measurement and Analysis of Computing Systems"
+    volume: 6
+    issue: 1
+    year: 2022
+    doi: 10.1145/3508033
+    authors:
+      - family-names: Allmeier
+        given-names: Sebastian
+      - family-names: Gast
+        given-names: Nicolas
+  - type: conference-paper
+    title: "An analysis of the join the shortest queue (JSQ) policy"
+    notes: "Method of lin_raghavendra in pipeline/published_methods.py"
+    collection-title: "Proceedings of the 12th International Conference on Distributed Computing Systems (ICDCS)"
+    year: 1992
+    start: 362
+    end: 366
+    doi: 10.1109/icdcs.1992.235020
+    authors:
+      - family-names: Lin
+        given-names: "H.-C."
+      - family-names: Raghavendra
+        given-names: "C. S."
+  - type: article
+    title: "Queue-length-aware dispatching in large-scale heterogeneous systems"
+    notes: "Method of abdul_jaleel in pipeline/published_methods.py"
+    journal: "Queueing Systems"
+    volume: 108
+    issue: "1-2"
+    start: 125
+    end: 184
+    year: 2024
+    doi: 10.1007/s11134-024-09918-x
+    authors:
+      - family-names: "Abdul Jaleel"
+        given-names: Jazeem
+      - family-names: Doroudi
+        given-names: Sherwin
+      - family-names: Gardner
+        given-names: Kristen
+  - type: software
+    title: "rmf_tool"
+    url: "https://github.com/ngast/rmf_tool"
+    authors:
+      - family-names: Gast
+        given-names: Nicolas

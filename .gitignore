@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+# OMNeT++ build products and raw output
+omnet/out/
+omnet/**/*.o
+omnet/**/*_m.cc
+omnet/**/*_m.h
+omnet/src/Makefile
+omnet/src/sfcpools
+omnet/results/
+build/
+figures/out/
+results/

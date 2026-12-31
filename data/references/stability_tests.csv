@@ -1,0 +1,671 @@
+sfc,policy,rho,outcome,status,saturated_cluster
+antislow_Ewrandom_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+antislow_Ewrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n160_K3,JIQ,0.975,growing (CTMC),ok,n/a
+antislow_Ewrandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n160_K3,PO2C,0.95,growing (short test),no fixed point,yes
+antislow_Ewrandom_n160_K3,PO2C,0.975,growing (short test),no fixed point,yes
+antislow_Ewrandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n20_K3,JIQ,0.9,growing (CTMC),ok,n/a
+antislow_Ewrandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n20_K3,PO2C,0.975,growing (short test),no fixed point,yes
+antislow_Ewrandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n20_K3,SED-PO2C,0.95,growing (one run),no fixed point,yes
+antislow_Ewrandom_n40_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n40_K3,PO2C,0.975,growing (short test),no fixed point,yes
+antislow_Ewrandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n40_K3,SED-PO2C,0.95,growing (one run),no fixed point,yes
+antislow_Ewrandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n80_K3,JIQ,0.95,growing (CTMC),ok,n/a
+antislow_Ewrandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n80_K3,PO2C,0.95,growing (short test),no fixed point,yes
+antislow_Ewrandom_n80_K3,PO2C,0.975,growing (short test),no fixed point,yes
+antislow_Ewrandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+antislow_Ewrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+antislow_Ewrandom_n8_K3,SED-PO2C,0.975,growing (CTMC),no fixed point,yes
+classes_Ewrandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+classes_Ewrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n20_K3,JIQ,0.95,growing (CTMC),ok,n/a
+classes_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n40_K3,JIQ,0.975,growing (CTMC),ok,n/a
+classes_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n5_K3,JSQ,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n5_K3,PO2C,0.95,growing (short test),no fixed point,yes
+classes_Ewrandom_n5_K3,PO2C,0.975,growing (short test),no fixed point,yes
+classes_Ewrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+classes_Ewrandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+classes_Ewrandom_n8_K3,PO2C,0.95,growing (short test),no fixed point,yes
+classes_Ewrandom_n8_K3,PO2C,0.975,growing (short test),no fixed point,yes
+classes_Ewrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n10_K3,JIQ,0.9,growing (one run),ok,n/a
+hot_frac_Ewrandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n160_K3,JIQ,0.975,growing (CTMC),ok,n/a
+hot_frac_Ewrandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n20_K3,SED-PO2C,0.99,growing (CTMC),no fixed point,yes
+hot_frac_Ewrandom_n40_K3,JIQ,0.95,growing (CTMC),ok,n/a
+hot_frac_Ewrandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n5_K3,PO2C,0.975,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n80_K3,SED-PO2C,0.99,growing (one run),no fixed point,yes
+hot_frac_Ewrandom_n8_K3,JIQ,0.9,growing (CTMC),ok,n/a
+hot_frac_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+hot_frac_Ewrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+hot_frac_Ewrandom_n8_K3,SED-PO2C,0.975,growing (CTMC),no fixed point,yes
+mixed_Clone_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Clone_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Clone_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Clone_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Clone_n160_K3,JIQ,0.975,growing (CTMC),ok,n/a
+mixed_Clone_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Clone_n20_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Clone_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Clone_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Clone_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Clone_n40_K3,JIQ,0.9,growing (one run),ok,n/a
+mixed_Clone_n40_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Clone_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Clone_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Clone_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Clone_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Clone_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Clone_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Clone_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Clone_n80_K3,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Clone_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Clone_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Clone_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Clone_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Clone_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Clone_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n10_K3,JIQ,0.8,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Crandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Crandom_n160_K3,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Crandom_n160_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n160_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Crandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Crandom_n20_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n20_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Crandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Crandom_n40_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n40_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n40_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Crandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Crandom_n5_K3,JIQ,0.8,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n5_K3,SED-PO2C,0.99,growing (CTMC),no fixed point,yes
+mixed_Crandom_n80_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n80_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Crandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Crandom_n8_K3,JIQ,0.8,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Crandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n10_K3,JIQ,0.9,growing (one run),ok,n/a
+mixed_Elone_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Elone_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n10_K5,JIQ,0.9,growing (CTMC),ok,n/a
+mixed_Elone_n10_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Elone_n10_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n10_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n160_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n20_K3,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Elone_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n20_K5,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Elone_n20_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n20_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n40_K3,JIQ,0.95,growing (one run),ok,n/a
+mixed_Elone_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n40_K5,JIQ,0.95,growing (one run),ok,n/a
+mixed_Elone_n40_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n40_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K3,SED-PO2C,0.99,growing (CTMC),no fixed point,yes
+mixed_Elone_n5_K5,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n5_K5,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Elone_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n80_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n80_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n8_K3,JIQ,0.9,growing (CTMC),ok,n/a
+mixed_Elone_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Elone_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Elone_n8_K5,JIQ,0.9,growing (CTMC),ok,n/a
+mixed_Elone_n8_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Elone_n8_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Elone_n8_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Erandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Erandom_n160_K3,JIQ,0.975,growing (CTMC),ok,n/a
+mixed_Erandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Erandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Erandom_n20_K3,SED-PO2C,0.975,growing (one run),no fixed point,yes
+mixed_Erandom_n40_K3,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Erandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Erandom_n40_K3,SED-PO2C,0.975,growing (one run),no fixed point,yes
+mixed_Erandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n5_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Erandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Erandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Erandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Erandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n10_K3,JIQ,0.95,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n10_K3,JIQ,0.975,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n10_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n10_K3,SED-PO2C,0.975,growing (one run),no fixed point,yes
+mixed_Ewrandom_n10_K5,JIQ,0.9,growing (CTMC),ok,n/a
+mixed_Ewrandom_n10_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n10_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n10_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n10_K5,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n10_K5,SED-PO2C,0.975,growing (one run),no fixed point,yes
+mixed_Ewrandom_n160_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n160_K3,Random,0.8,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n160_K5,JIQ,0.975,growing (one run),ok,n/a
+mixed_Ewrandom_n160_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n20_K3,JIQ,0.95,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n20_K3,JIQ,0.975,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n20_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n20_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n20_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n20_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n20_K5,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n320_K3,JIQ,0.99,growing (CTMC),ok,n/a
+mixed_Ewrandom_n40_K3,JIQ,0.975,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n40_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n40_K3,Random,0.8,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n40_K5,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Ewrandom_n40_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n40_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n5_K3,JIQ,0.9,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n5_K3,JIQ,0.95,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n5_K3,JIQ,0.975,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n5_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n5_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Ewrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n5_K3,SED-PO2C,0.95,growing (CTMC),no fixed point,yes
+mixed_Ewrandom_n5_K5,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n5_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n5_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n5_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n5_K5,PO2C,0.95,growing (short test),no fixed point,yes
+mixed_Ewrandom_n5_K5,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Ewrandom_n5_K5,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n80_K3,JIQ,0.975,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n80_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n80_K3,Random,0.8,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n80_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n80_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n8_K3,JIQ,0.9,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n8_K3,JIQ,0.95,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n8_K3,JIQ,0.975,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n8_K3,JIQ,0.99,growing (short test),no fixed point,n/a
+mixed_Ewrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n8_K3,SED-PO2C,0.975,growing (CTMC),no fixed point,yes
+mixed_Ewrandom_n8_K5,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n8_K5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n8_K5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n8_K5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Ewrandom_n8_K5,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Ewrandom_n8_K5,SED-PO2C,0.975,growing (CTMC),no fixed point,yes
+mixed_Xlone_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n40_K3,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Xlone_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xlone_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xlone_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xrandom_n10_K3,SED-PO2C,0.975,growing (one run),no fixed point,yes
+mixed_Xrandom_n160_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xrandom_n20_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n20_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Xrandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xrandom_n40_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n40_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Xrandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xrandom_n5_K3,JIQ,0.8,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xrandom_n5_K3,SED-PO2C,0.975,growing (CTMC),no fixed point,yes
+mixed_Xrandom_n80_K3,JIQ,0.95,growing (CTMC),ok,n/a
+mixed_Xrandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+mixed_Xrandom_n80_K3,SED-PO2C,0.975,growing (CTMC),no fixed point,yes
+mixed_Xrandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+mixed_Xrandom_n8_K3,PO2C,0.975,growing (short test),no fixed point,yes
+mixed_Xrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+offload_Ewrandom_n10_K3,JIQ,0.975,growing (one run),ok,n/a
+offload_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+offload_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+offload_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+offload_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+offload_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),ok,n/a
+offload_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r0,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r0,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r0,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r0,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r0,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r1,JIQ,0.8,growing (CTMC),ok,n/a
+random_Ewrandom_n10_K3_r1,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r1,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r1,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r1,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r1,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r1,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r2,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r2,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r2,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r2,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r2,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r3,JIQ,0.8,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r3,PO2C,0.8,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r3,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r3,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r4,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r4,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r4,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r4,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r4,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r4,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r5,JIQ,0.8,growing (CTMC),ok,n/a
+random_Ewrandom_n10_K3_r5,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r5,PO2C,0.8,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r5,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r5,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r6,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r6,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r6,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r6,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r6,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r7,JIQ,0.8,growing (CTMC),ok,n/a
+random_Ewrandom_n10_K3_r7,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r7,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r7,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r7,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r7,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r7,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r8,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n10_K3_r8,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r8,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r8,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r8,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r9,JIQ,0.8,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r9,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r9,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r9,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r9,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n10_K3_r9,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n10_K3_r9,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r0,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r0,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r0,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r1,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r1,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r1,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r1,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r1,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r2,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r2,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r2,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r2,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r2,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r3,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r3,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r4,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r4,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r4,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r4,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r4,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r5,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r5,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r5,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r6,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r6,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r6,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r6,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r6,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r7,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r7,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r7,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r7,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r8,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r8,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r8,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r8,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r8,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r9,JIQ,0.95,growing (CTMC),ok,n/a
+random_Ewrandom_n160_K3_r9,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r9,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n160_K3_r9,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n160_K3_r9,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r0,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r0,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r0,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r0,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r0,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r0,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r1,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r1,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r1,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r1,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r1,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r1,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r2,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r2,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r2,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r2,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r2,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r2,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r3,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r3,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r3,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r4,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r4,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r4,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r4,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r4,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r4,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r5,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r5,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r5,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r5,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r5,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r5,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r6,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r6,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r6,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r6,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r6,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r6,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r7,JIQ,0.9,growing (CTMC),ok,n/a
+random_Ewrandom_n40_K3_r7,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r7,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r7,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r7,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r7,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r8,JIQ,0.9,growing (one run),ok,n/a
+random_Ewrandom_n40_K3_r8,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r8,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r8,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r8,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r8,PO2C,0.95,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r9,JIQ,0.9,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r9,JIQ,0.95,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r9,JIQ,0.975,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r9,JIQ,0.99,growing (CTMC),no fixed point,n/a
+random_Ewrandom_n40_K3_r9,PO2C,0.9,growing (short test),no fixed point,yes
+random_Ewrandom_n40_K3_r9,PO2C,0.95,growing (short test),no fixed point,yes
+receivers_Ewrandom_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n10_K3,PO2C,0.95,growing (short test),ok,yes
+receivers_Ewrandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n160_K3,JIQ,0.975,growing (CTMC),ok,n/a
+receivers_Ewrandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n160_K3,PO2C,0.95,growing (short test),no fixed point,yes
+receivers_Ewrandom_n160_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n20_K3,JIQ,0.9,growing (CTMC),ok,n/a
+receivers_Ewrandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n20_K3,PO2C,0.95,growing (short test),no fixed point,yes
+receivers_Ewrandom_n20_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n40_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n40_K3,PO2C,0.95,growing (short test),no fixed point,yes
+receivers_Ewrandom_n40_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n5_K3,JIQ,0.8,growing (CTMC),ok,n/a
+receivers_Ewrandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n5_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n80_K3,JIQ,0.95,growing (CTMC),ok,n/a
+receivers_Ewrandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n80_K3,PO2C,0.95,growing (short test),no fixed point,yes
+receivers_Ewrandom_n80_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+receivers_Ewrandom_n8_K3,PO2C,0.975,growing (short test),no fixed point,yes
+receivers_Ewrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
+receivers_Ewrandom_n8_K3,SED-PO2C,0.95,growing (CTMC),no fixed point,yes
+skew_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n160_K3,JIQ,0.975,growing (CTMC),ok,n/a
+skew_Ewrandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n20_K3,JIQ,0.95,growing (CTMC),ok,n/a
+skew_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n40_K3,JIQ,0.95,growing (CTMC),ok,n/a
+skew_Ewrandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n80_K3,JIQ,0.975,growing (CTMC),ok,n/a
+skew_Ewrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),ok,n/a
+skew_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+skew_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n80_K3,JIQ,0.99,growing (one run),ok,n/a
+spread_mild_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),ok,n/a
+spread_mild_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+spread_mild_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n10_K3,JIQ,0.8,growing (CTMC),ok,n/a
+wide_Ewrandom_n10_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n10_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n10_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n10_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n10_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n10_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n10_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n160_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n160_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n160_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n160_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n160_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n20_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n20_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n20_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n20_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n20_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n20_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n20_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n320_K3,JIQ,0.975,growing (CTMC),ok,n/a
+wide_Ewrandom_n320_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n320_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n320_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n320_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n40_K3,JIQ,0.9,growing (CTMC),ok,n/a
+wide_Ewrandom_n40_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n40_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n40_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n40_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n40_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n40_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n5_K3,JIQ,0.8,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n5_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n5_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n5_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n5_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n5_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n5_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n5_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n80_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n80_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n80_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n80_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n80_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n80_K3,PO2C,0.99,growing (short test),no fixed point,yes
+wide_Ewrandom_n8_K3,JIQ,0.8,growing (CTMC),ok,n/a
+wide_Ewrandom_n8_K3,JIQ,0.9,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n8_K3,JIQ,0.95,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n8_K3,JIQ,0.975,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n8_K3,JIQ,0.99,growing (CTMC),no fixed point,n/a
+wide_Ewrandom_n8_K3,PO2C,0.95,growing (short test),no fixed point,yes
+wide_Ewrandom_n8_K3,PO2C,0.975,growing (short test),no fixed point,yes
+wide_Ewrandom_n8_K3,PO2C,0.99,growing (short test),no fixed point,yes
